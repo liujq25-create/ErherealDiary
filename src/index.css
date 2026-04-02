@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Zhi+Mang+Xing&family=Dancing+Script:wght@400;700&family=Inter:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif SC", "Playfair Display", serif;
+  --font-calligraphy: "Zhi Mang Xing", cursive;
+  --font-flowery: "Dancing Script", cursive;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-paper: #fdfbf0; /* More yellow book page color */
+  --color-ink: #2c2c2c;
+  --color-sepia: #704214;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink font-serif;
+  }
+}
+
+/* Vertical text utility */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* Custom scrollbar for that vintage feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(112, 66, 20, 0.2);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(112, 66, 20, 0.4);
+}

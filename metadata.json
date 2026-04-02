@@ -1,0 +1,5 @@
+{
+  "name": "Ethereal Diary",
+  "description": "A vintage book-style diary app with weather-responsive backgrounds and poetic aesthetics.",
+  "requestFramePermissions": ["geolocation"]
+}
